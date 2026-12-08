@@ -1,0 +1,60 @@
+{
+  "note": "Вымышленные демонстрационные новости. Не являются реальными публикациями.",
+  "status": "ok",
+  "news": [
+    {
+      "id": "demo-1",
+      "title": "Пример: любительский телескоп поймал новую комету",
+      "description": "Демонстрационная запись о наблюдениях в космос.",
+      "url": "https://example.com/demo/comet",
+      "author": "Демо-редакция",
+      "published": "2026-12-07 09:00:00",
+      "category": ["science"]
+    },
+    {
+      "id": "demo-2",
+      "title": "Пример: в офисе появился новый кофейный автомат",
+      "description": "Демонстрационная новость о еде и работе.",
+      "url": "https://example.com/demo/coffee",
+      "author": "Демо-редакция",
+      "published": "2026-12-07 10:30:00",
+      "category": ["food"]
+    },
+    {
+      "id": "demo-3",
+      "title": "Пример: команда выиграла матч чемпионата",
+      "description": "Демонстрационный спортивный репортаж.",
+      "url": "https://example.com/demo/match",
+      "author": "Демо-редакция",
+      "published": "2026-12-07 12:00:00",
+      "category": ["sports"]
+    },
+    {
+      "id": "demo-4",
+      "title": "Пример: новый чип для ноутбуков",
+      "description": "Демонстрационная заметка о технологиях.",
+      "url": "https://example.com/demo/chip",
+      "author": "Демо-редакция",
+      "published": "2026-12-07 13:15:00",
+      "category": ["technology"]
+    },
+    {
+      "id": "demo-5",
+      "title": "Пример: как выбрать маршрут для поездки на выходные",
+      "description": "Демонстрационный материал о путешествиях.",
+      "url": "https://example.com/demo/trip",
+      "author": "Демо-редакция",
+      "published": "2026-12-07 14:00:00",
+      "category": ["travel"]
+    },
+    {
+      "id": "demo-6",
+      "title": "Пример: новый релиз игры получил обновление",
+      "description": "Демонстрационная новость об играх.",
+      "url": "https://example.com/demo/game",
+      "author": "Демо-редакция",
+      "published": "2026-12-07 15:30:00",
+      "category": ["game"]
+    }
+  ]
+}
